@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Weekly project sync meeting",
+    "meeting_date": "2026-04-02",
+    "start_time": "14:00",
+    "duration_minutes": 45,
+    "attendees": [
+      "manager@company.com"
+    ],
+    "source": "email"
+  },
+  {
+    "title": "Budget discussion",
+    "meeting_date": "2026-04-03",
+    "start_time": "11:30",
+    "duration_minutes": 30,
+    "attendees": [
+      "teammate@company.com"
+    ],
+    "source": "email"
+  }
+]

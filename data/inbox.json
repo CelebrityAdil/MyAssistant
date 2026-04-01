@@ -1,0 +1,17 @@
+[
+  {
+    "from": "manager@company.com",
+    "subject": "Weekly project sync meeting",
+    "body": "Can we do a meeting tomorrow at 2pm for 45 min?"
+  },
+  {
+    "from": "teammate@company.com",
+    "subject": "Budget discussion",
+    "body": "Let's have a call on 2026-04-03 at 11:30am for 30 min"
+  },
+  {
+    "from": "news@newsletter.com",
+    "subject": "Product updates",
+    "body": "No action needed"
+  }
+]
